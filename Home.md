@@ -1,1 +1,1 @@
-Welcome to the Travel-App wiki!
+Welcome to the Travel-App! Po prawej stronie: funkcjonalność
