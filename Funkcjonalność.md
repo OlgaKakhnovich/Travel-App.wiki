@@ -20,7 +20,6 @@
       *  Użytkownicy mogą tworzyć albumy związane z miejscami, które odwiedzili, i dodawać do nich zdjęcia.
 
 ***
-Jeżeli zmożemy: 
 
 7. Funkcje społecznościowe:
 
