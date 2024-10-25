@@ -21,10 +21,5 @@
 
 ***
 
-7. Funkcje społecznościowe:
 
-       * Użytkownicy mogą tworzyć posty dotyczące swoich podróży, które będą widoczne dla innych użytkowników
-       * Użytkownicy mogą przeglądać profile innych osób oraz ich posty, zdjęcia i albumy
-       * Opcja dodawania ulubionych użytkowników oraz śledzenia ich aktywności
-       * Możliwość lajkowania postów i recenzji innych użytkowników
-       * Albumy są prywatne i publiczne
+      
